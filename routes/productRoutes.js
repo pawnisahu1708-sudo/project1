@@ -55,6 +55,7 @@ router.post(
   validate(productSchema),
   addProduct
 );
+ngfhjj
 router.put(
     "/:id",
     protect,
